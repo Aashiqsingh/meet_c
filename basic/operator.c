@@ -14,7 +14,7 @@
 // 2. assignment operator : = , += , -= , *= , /= , %=
 // 3. relational operator : == , != , > , < , >= , <=
 // 4. logical operator : && , || , !
-// 5. bitwise operator : & , | , ^ ,
+// 5. bitwise operator : & , | , ^ - XOR (Exclusive OR) ,
 // 6 shift operator : << , >>
 
 #include<stdio.h>
@@ -26,3 +26,34 @@ void main()
 
     printf("%d\n",a++); // 5
 }
+
+
+// logical operator
+
+A | B | &&
+0 | 0 | 0
+0 | 1 | 0
+1 | 0 | 0
+1 | 1 | 1
+
+A | B | ||
+0 | 0 | 0
+0 | 1 | 1
+1 | 0 | 1
+1 | 1 | 1
+
+A | B | !
+0 | 0 | 0
+1 | 0 | 1
+0 | 1 | 1
+1 | 1 | 0
+
+
+Bitwise operator
+A | B   | & | | | ^
+0 | 0   | 0 | 0  | 0
+0 | 1   | 0 | 1  | 1
+1 | 0   | 0 | 1  | 1
+1 | 1   | 1 | 1  | 0
+
+
