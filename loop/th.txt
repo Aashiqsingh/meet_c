@@ -1,0 +1,22 @@
+There are two types of loop
+1. entry controlled loop
+    - for loop
+               step 1         step 2       step 4
+        for(intialization ; condition ; incre/decre)
+        {
+            // execution - step 3
+        }
+    - while loop
+        intialization - step 1
+        while(condtion - step 2)
+        {
+            // execution - step 3
+            incre/decre - step 4
+        }
+2. exit controlled loop
+    - do while loop
+        declation - step 1
+        do{
+            // execution - step 2
+            incre/decre - step 3
+        }while(condition - step 4);
